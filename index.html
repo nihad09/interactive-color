@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive Color Palette</title>
+    <script src="colorpalette.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="palette-container">
+        <h1> Interactive Color Palette</h1>
+        
+        <h3>Preset Colors</h3>
+        <button class="color-btn" style="background-color: #FF6B6B;" onclick="changeColor('#FF6B6B', 'Coral Red')">Coral Red</button>
+        <button class="color-btn" style="background-color: #4ECDC4;" onclick="changeColor('#4ECDC4', 'Turquoise')">Turquoise</button>
+        <button class="color-btn" style="background-color: #45B7D1;" onclick="changeColor('#45B7D1', 'Sky Blue')">Sky Blue</button>
+        <button class="color-btn" style="background-color: #96CEB4;" onclick="changeColor('#96CEB4', 'Mint Green')">Mint Green</button>
+        <button class="color-btn" style="background-color: #FFEAA7;" onclick="changeColor('#FFEAA7', 'Warm Yellow')">Warm Yellow</button>
+        <button class="color-btn" style="background-color: #B388EB;" onclick="changeColor('#B388EB', 'Lavender')">Lavender</button>
+        <button class="color-btn" style="background-color: #F67280;" onclick="changeColor('#F67280', 'Rose Pink')">Rose Pink</button>
+        <button class="color-btn" style="background-color: #C0C0C0;" onclick="changeColor('#C0C0C0', 'Silver')">Silver</button>
+
+        <div id="current-color">Current Color: Default White</div>
+        
+        <h3>Create Custom Color</h3>
+        <div class="slider-container">
+            <label>Red: <input type="range" class="slider" id="red-slider" min="0" max="255" value="128"></label>
+            <span id="red-value">128</span><br>
+            
+            <label>Green: <input type="range" class="slider" id="green-slider" min="0" max="255" value="128"></label>
+            <span id="green-value">128</span><br>
+            
+            <label>Blue: <input type="range" class="slider" id="blue-slider" min="0" max="255" value="128"></label>
+            <span id="blue-value">128</span><br>
+        </div>
+        
+        <div id="rgb-display">RGB(128, 128, 128)</div>
+        <button onclick="applyCustomColor()">Apply Custom Color</button>
+
+        <div>
+            <button class="btn-reset" onclick="resetColor()">Reset to Default</button>
+            <button class="btn-random" onclick="randomColor()"> Random Color</button>
+        </div>
+
+        <div id="history">
+            <h3>Color History</h3>
+            <div id="history-list"></div>
+        </div>
+    </div>
+</body>
+</html>
